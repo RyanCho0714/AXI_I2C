@@ -1,0 +1,25 @@
+# Vivado
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/*.xpr
+*.gen/
+NA.*
+vivado*.backup.jou
+vivado*.backup.log
+
+# Vitis / SDK build output
+Debug/
+Release/
+*.elf
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
